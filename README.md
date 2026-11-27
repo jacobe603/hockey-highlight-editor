@@ -1,6 +1,6 @@
-# GoPro Highlight Editor for hockey parents
+# Hockey Highlight Editor
 
-Turn a game filmed on a GoPro into two videos ready for YouTube:
+For hockey parents: turn a game filmed on a GoPro into two videos ready for YouTube:
 
 - **Highlights**: every moment you tagged during the game, cut together.
 - **Full game**: the whole game in one file, with a chapter for each period and highlight.
@@ -32,12 +32,12 @@ Everything runs on your own Windows PC. Nothing is uploaded anywhere and there i
 
 ## Install
 
-1. Go to [**Releases**](../../releases/latest) and download `GoProHighlightEditor-Setup-<version>.exe`
+1. Go to [**Releases**](../../releases/latest) and download `HockeyHighlightEditor-Setup-<version>.exe`
    (about 185 MB).
 2. Run it. Windows may show **"Windows protected your PC"**, because the program is not signed
    with a paid certificate. Click **More info**, then **Run anyway**.
 3. Click through the installer. It installs just for you, so it does not need an administrator
-   password, and it adds GoPro Highlight Editor to the Start menu.
+   password, and it adds Hockey Highlight Editor to the Start menu.
 
 **What you need:** Windows 10 or 11 (64-bit), 8 GB of memory (16 GB is better), and free disk
 space for the videos you make: about 1-2 GB for the highlights and 8-10 GB for a full game.
@@ -318,11 +318,11 @@ game folders, so read it through before posting (issues are public) and remove a
 rather not share.
 
 **Disk space.** The program keeps its previews in your user folder
-(`%LocalAppData%\GoProHighlightEditorSimple`) and cleans out ones not used for two months; it
+(`%LocalAppData%\HockeyHighlightEditor`) and cleans out ones not used for two months; it
 never keeps more than 20 GB. Uninstalling removes them.
 
 ---
 
 The program uses [FFmpeg](https://ffmpeg.org) (included, licensed under the GNU GPL; its licence
 and source details are in the `ffmpeg` folder where the program is installed). GoPro, HiLight and
-Quik are trademarks of GoPro, Inc. This program is not made by or connected with GoPro.
+Quik are trademarks of GoPro, Inc. Hockey Highlight Editor is not made by or connected with GoPro.
