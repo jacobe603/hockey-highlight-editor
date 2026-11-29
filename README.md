@@ -185,9 +185,8 @@ tag whose clip you have not made longer or shorter. 7 and 3 suit most plays; mak
 if your tags tend to be late.
 
 **Saves and goals (optional).** Press `S` on a clip that was a save, or `G` on a goal (press again
-to undo it). The clip shows it, the highlights can show a running count of shots and goals with a
-**GOAL** title on each goal, and the YouTube description lists the shots, saves and save
-percentage.
+to undo it). The clip shows it, the highlights can show a running count of shots and goals in the
+corner, and the YouTube description lists the shots, saves and save percentage.
 
 **Finding moments you forgot to tag.** Switch to **Whole game** at the top right. The timeline then
 covers the whole game, with **P1**, **P2** and **P3** where each period starts, a marker for every
@@ -228,8 +227,9 @@ straight away, while it plays**, so play a clip and adjust until it looks right.
 
 **One look for the whole game.** The look is the same for every recording, but each recording is
 measured on its own, so a period filmed after the lights changed still ends up matching the
-others. If one period really needs something different, tick **This period only** while watching
-it, then adjust.
+others. If one period really needs something different, tick **Give Period 2 its own look** (it
+names the period showing) and adjust: only that period changes. A line under the box says where
+your changes go. Untick it and the period goes back to the same look as the rest of the game.
 
 Once the look is right, **Hide** folds the panel away to one line. The look still goes on the video.
 
@@ -259,8 +259,8 @@ If a team is left blank, the program warns you, because the titles would say "Ho
    whole game** or **A video for each period** (each with a fade and a "PERIOD 1" title, handy for
    a coach). Under each choice the program lists the files it will save and about how big they
    are, and the total against the free space on the drive.
-2. If you marked saves and goals, **Show the shots and goals on the video** adds the running count
-   and the GOAL titles to the highlights.
+2. If you marked saves and goals, **Show the shot count in the corner** adds the running count
+   (SHOTS 11 GOALS 1) to the highlights. It goes up at each highlight.
 3. Choose the quality:
    - **YouTube 1440p (recommended).** YouTube plays 1440p uploads at higher quality, even to
      people watching in 1080p.
