@@ -3,7 +3,8 @@
 For hockey parents: turn a game filmed on a GoPro into two videos ready for YouTube:
 
 - **Highlights**: every moment you tagged during the game, cut together.
-- **Full game**: the whole game in one file, with a chapter for each period and highlight.
+- **Full game**: the whole game in one file with a chapter for each period and highlight, or a file
+  for each period.
 
 You tag the good moments while you watch (with the GoPro Quik app on your phone), then this
 program finds those tags, lets you check and fix each clip, makes the video look its best, and
@@ -111,7 +112,8 @@ Stopping and starting the recording between periods is fine.
 ## After the game: copy the files
 
 Put each game in its own folder on your PC, and copy into it everything the camera recorded for
-that game, straight from the SD card (with a card reader, or the camera plugged in by USB):
+that game, straight from the SD card's `DCIM\100GOPRO` folder (with a card reader, or the camera
+plugged in by USB):
 
 - the videos: **`GX01xxxx.MP4`**, `GX02xxxx.MP4`, ... (or `GH...` on older cameras)
 - the small preview copies: **`GL01xxxx.LRV`**, ... Copy these too. With them, previews in the
@@ -129,9 +131,14 @@ Start the program and click **Open game folder...** (or drag the folder onto the
 
 ![Step 1: the game's recordings, with how many highlights each has](docs/images/01-footage.jpg)
 
-The program lists each recording with its length and how many highlights were tagged in it.
-**Untick anything that is not the game**, like a warm-up or a recording started by accident (very
-short recordings are left out already). Then click **Review the clips**.
+The program lists each recording under the period it belongs to, with its length and how many
+highlights were tagged in it. It works out the periods from the breaks between recordings, and
+from then on talks in periods: "Period 2 at 3:55". **Untick anything that is not the game**, like a
+warm-up or a recording started by accident (very short recordings are left out already). Then
+click **Review the clips**.
+
+If the folder has no `.LRV` files, a note on the video says so: the program makes its own previews
+instead, so the first look at each clip takes a few seconds. **Got it** hides the note.
 
 If you trust the tags and just want the videos, **Skip to export** goes straight to step 3.
 
@@ -139,39 +146,59 @@ If you trust the tags and just want the videos, **Skip to export** goes straight
 
 ## Step 2: review the clips and the look
 
-Each tag is now a clip. The clips are along the bottom, grouped by period and by video file;
-the video plays the current clip with the look applied.
+Each tag is now a clip. The clips are along the bottom, grouped by period; the video plays the
+current clip with the look applied.
 
 ![Step 2: reviewing the clips](docs/images/02-review.jpg)
 
 **Watching the clips**
 
-- **Play** plays the clips one after another, like the finished highlights. Untick **Play on
-  into the next clip** to stop at the end of each.
+- **Play** (or `Space`) plays the clips one after another, like the finished highlights. Untick
+  **Play all clips** to stop at the end of each.
+- **Speed** plays at 1×, 2× or 4× (keys `1`, `2`, `4`).
 - Click any clip at the bottom to jump to it. Its dot is **green** when its preview is ready and
   **yellow** while it is still being made (it plays a few seconds after you click it).
+- The **timeline** under the video shows the clip in blue with its highlight marked, and a green
+  line where play came near the net. Click or drag on it to move through the video, and scroll
+  the mouse wheel over it to zoom in.
 
-**Fixing a clip.** If the clip starts too late or too early, move its tag:
+**Making a clip longer or shorter.** Drag the white ends of the blue clip on the timeline. Or play
+to where it should start and click **Start here** (`I`), or to where it should end and click **End
+here** (`O`). **Reset** puts the usual length back.
+
+**Moving a clip.** If the clip starts too late or too early, move it:
 
 | Button | Key | What it does |
 | --- | --- | --- |
-| **◀◀ 1 s earlier** / **1 s later ▶▶** | | Moves the clip by a second. |
+| **◀◀ 1 s** / **1 s ▶▶** | | Moves the clip by a second. |
 | **◀ 0.2 s** / **0.2 s ▶** | `[` / `]` | Moves it a little. |
-| **Set highlight here** | `S` | Moves the tag to the moment showing now. |
-| **+ Add highlight here** | `A` | Adds a new tag at the moment showing now. |
+| **Move clip here** | `M` | Moves the clip so its highlight is the moment showing now. |
+| **+ Add highlight here** | `A` | Adds a new clip at the moment showing now. |
 | **Remove clip** | `Delete` | Removes a missed or accidental tag. |
 | **Undo** | `Ctrl+Z` | Undoes the last change. |
 
-Other keys: `Space` play/pause, `←` / `→` jump 2 seconds, `↑` / `↓` previous or next clip.
+Other keys: `←` / `→` jump 2 seconds (with `Shift`, 10), `,` / `.` step a frame, `↑` / `↓`
+previous or next clip. The full list is on the right, under **Keys**.
 
 **Seconds before** and **Seconds after** (on the right) set how much of the game goes around every
-tag. 7 and 3 suit most plays; make *before* longer if your tags tend to be late.
+tag whose clip you have not made longer or shorter. 7 and 3 suit most plays; make *before* longer
+if your tags tend to be late.
 
-**Finding moments you forgot to tag.** Switch to **Whole game** at the top right. The slider then
-covers the whole game, with a tick for every tag. Drag to any moment, and when you find a play
-you missed, click **+ Add highlight here**.
+**Saves and goals (optional).** Press `S` on a clip that was a save, or `G` on a goal (press again
+to undo it). The clip shows it, the highlights can show a running count of shots and goals with a
+**GOAL** title on each goal, and the YouTube description lists the shots, saves and save
+percentage.
 
-![Whole game: the slider covers the game, with a tick for each highlight](docs/images/04-whole-game.jpg)
+**Finding moments you forgot to tag.** Switch to **Whole game** at the top right. The timeline then
+covers the whole game, with **P1**, **P2** and **P3** where each period starts, a marker for every
+highlight, and green where play came near the net. Bright green with no blue clip over it may be a
+play the camera missed: **Next play** (or `↓`) jumps from one to the next. When you find one,
+click **+ Add highlight here** (or press `A`, or `S` or `G` to add it as a save or a goal).
+
+![Whole game: the whole game on the timeline, with each period, each highlight and play near the net](docs/images/04-whole-game.jpg)
+
+Without the camera's `.LRV` files, the first look at a new part of the game takes a moment while
+the program makes a preview of it. Playing through the whole game at 4× works best with them.
 
 Your changes are saved as you go, in the game's folder. **Restore the camera's highlights** puts
 back the tags the camera recorded, if you want to start over.
@@ -201,8 +228,10 @@ straight away, while it plays**, so play a clip and adjust until it looks right.
 
 **One look for the whole game.** The look is the same for every recording, but each recording is
 measured on its own, so a period filmed after the lights changed still ends up matching the
-others. If one recording really needs something different, tick **This recording only** while
-watching it, then adjust.
+others. If one period really needs something different, tick **This period only** while watching
+it, then adjust.
+
+Once the look is right, **Hide** folds the panel away to one line. The look still goes on the video.
 
 **Brightness pumping.** If the brightness pulses up and down inside a clip, that is the camera's
 automatic ISO. The preview shows it, but the exported video evens it out. (Locking ISO on the
@@ -214,27 +243,38 @@ camera prevents it; see [camera settings](#camera-settings).)
 
 ![Step 3: the game's details and the export](docs/images/05-export.jpg)
 
-**The game (left).** Type in the teams, date, level, rink, score, jersey colours and, if the
-video is for one player, their name, number and position. Everything is optional. It is used for
-the file names, the YouTube title and description, and the thumbnail prompt. Your team, colours
-and player are remembered for the next game.
+**The game (left).** Everything is optional. It is used for the file names, the YouTube title and
+description, and the thumbnail prompt. It comes in two parts:
+
+- **Your team and player**: your team, level and jersey colours, and the player the video is for
+  (name, number, position). These are saved: type them once and every game after fills them in.
+- **This game**: the opponent and their colours, home or away, the date, rink, tournament, score
+  and any notes.
+
+If a team is left blank, the program warns you, because the titles would say "Home" or "Away".
 
 **Export (right).**
 
-1. Choose **Highlights**, **Full game**, or both. **Also save each period as its own file** adds
-   a separate file per period, with a fade and a "PERIOD 1" title on each (handy for a coach).
-2. Choose the quality:
+1. Choose **Highlights**, **Full game**, or both. For the full game, choose **One video of the
+   whole game** or **A video for each period** (each with a fade and a "PERIOD 1" title, handy for
+   a coach). Under each choice the program lists the files it will save and about how big they
+   are, and the total against the free space on the drive.
+2. If you marked saves and goals, **Show the shots and goals on the video** adds the running count
+   and the GOAL titles to the highlights.
+3. Choose the quality:
    - **YouTube 1440p (recommended).** YouTube plays 1440p uploads at higher quality, even to
      people watching in 1080p.
    - **Smaller (1080p).** Quicker to make and upload. Good for a slow PC or a slow connection.
    - **Archive (full 4K).** The best copy to keep. Large files.
-3. **Save to** is the folder for the videos; leave it empty to save them next to the game's
-   videos.
-4. Click **How long will it take?** for an estimate, then **Export**.
+4. **Save to** shows where the videos will go: next to the game's videos, unless you **Choose...**
+   another folder (remembered for the next game).
+5. Click **How long will it take?** for an estimate, then **Export**.
 
 On a recent laptop the highlights take a few minutes and the full game 15-30 minutes; without a
 graphics card for video, much longer (the program suggests 1080p then). The computer will not go
-to sleep while it exports. Plug a laptop in: the program warns you if it is on battery.
+to sleep while it exports. Plug a laptop in, and set Windows' **Power mode** to Balanced or Best
+performance: in "Best power efficiency" an export can take three times as long. The program warns
+you about both.
 
 ![Exporting](docs/images/06-exporting.jpg)
 
@@ -259,7 +299,10 @@ to sleep while it exports. Plug a laptop in: the program warns you if it is on b
    Wednesday, November 11, 2026
    Final: Lakeview Eagles 3, Prairie Storm 2
    Featuring #30 Alex (goalie)
+   Shots on goal: 11 · Saves: 10 · Goals: 1 (.909)
    ```
+
+   The shots line appears when you have marked saves and goals.
 
    The full game's description also lists **chapters**: a time for each period and highlight.
    YouTube turns these into sections on the progress bar, so viewers can jump straight to a
@@ -304,10 +347,14 @@ and the camera angle true to your game. Without it, the image tool invents a sce
 **"Windows protected your PC" when installing.** Click **More info**, then **Run anyway**. It
 appears because the program is not signed with a paid certificate.
 
-**The preview says "Getting this clip ready" or "Getting this moment ready".** Without the
-camera's `.LRV` files the program makes its own previews, a few seconds per clip. They are kept,
-so the next time you open the game they are instant. Copy the `.LRV` files next time to skip this
-completely.
+**The preview says "Making this clip's preview" or "Making a preview of this moment".** Without
+the camera's `.LRV` files the program makes its own previews, a few seconds per clip; the message
+counts the seconds and says how many are left. They are kept, so the next time you open the game
+they are instant. Copy the `.LRV` files next time to skip this completely.
+
+**The export is very slow.** Check that the laptop is plugged in to its own charger and that
+Windows' **Power mode** (Settings > System > Power & battery) is Balanced or Best performance. The
+Export step warns you when Windows is saving power, with a link to that setting.
 
 **The video freezes or stays black.** Click **Reload video** (under the sliders).
 
