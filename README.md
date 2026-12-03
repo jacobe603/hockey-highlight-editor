@@ -157,10 +157,15 @@ current clip with the look applied.
   **Play all clips** to stop at the end of each.
 - **Speed** plays at 1×, 2× or 4× (keys `1`, `2`, `4`).
 - Click any clip at the bottom to jump to it. Its dot is **green** when its preview is ready and
-  **yellow** while it is still being made (it plays a few seconds after you click it).
+  **yellow** while it is still being made (it plays a few seconds after you click it). On a
+  laptop, swipe sideways with two fingers over the clips (or over the zoomed-in timeline) to
+  scroll along them.
 - The **timeline** under the video shows the clip in blue with its highlight marked, and a green
   line where play came near the net. Click or drag on it to move through the video, and scroll
   the mouse wheel over it to zoom in.
+- The video is a small preview copy (**Preview · 432p** in its corner), so it looks softer than
+  your videos will. Its colours and brightness match the real video, so the look you set here
+  is the look you get, and the exported videos are made from the camera's full-size files.
 
 **Making a clip longer or shorter.** Drag the white ends of the blue clip on the timeline. Or play
 to where it should start and click **Start here** (`I`), or to where it should end and click **End
@@ -223,13 +228,21 @@ straight away, while it plays**, so play a clip and adjust until it looks right.
 | is from a dim rink and everything is murky | **Starting point: Dim rink**, then **Shadows** up |
 | has a blue, yellow or green tint on the ice | **Auto white balance** up (100% removes the tint) |
 | has dull colours, or colours that are too strong | **Colour** up or down |
-| is tilted | **Straighten**: line up the crossbar or the boards with the edge of the video |
+| is tilted | **Straighten** (see below) |
+
+**Straightening.** Tick **Grid** next to **Straighten** to keep guide lines on the video. Drag
+the lines onto the crossbar, click a corner of the grid to pin it (a gold ring marks it), and
+scroll to space the lines out from there to other marks on the ice. Then move **Straighten** until
+the crossbar runs along a line. Use the crossbar near the middle of the picture: the camera's
+wide lens bends the boards near the edges.
 
 **One look for the whole game.** The look is the same for every recording, but each recording is
 measured on its own, so a period filmed after the lights changed still ends up matching the
 others. If one period really needs something different, tick **Give Period 2 its own look** (it
 names the period showing) and adjust: only that period changes. A line under the box says where
 your changes go. Untick it and the period goes back to the same look as the rest of the game.
+The **Period** list at the top of the panel shows which period you are adjusting: pick another to
+jump to it, and back again, to compare them.
 
 Once the look is right, **Hide** folds the panel away to one line. The look still goes on the video.
 
@@ -270,7 +283,7 @@ If a team is left blank, the program warns you, because the titles would say "Ho
    another folder (remembered for the next game).
 5. Click **How long will it take?** for an estimate, then **Export**.
 
-On a recent laptop the highlights take a few minutes and the full game 15-30 minutes; without a
+On a recent laptop the highlights take a few minutes and the full game 10-30 minutes; without a
 graphics card for video, much longer (the program suggests 1080p then). The computer will not go
 to sleep while it exports. Plug a laptop in, and set Windows' **Power mode** to Balanced or Best
 performance: in "Best power efficiency" an export can take three times as long. The program warns
