@@ -59,7 +59,7 @@ program works with whatever the camera recorded.
 
 | Setting | Recommendation | Why |
 | --- | --- | --- |
-| Resolution / frame rate | **4K, 60 fps** (2.7K or 1080p at 60 also work) | 60 fps keeps fast play smooth. 4K leaves room to straighten the picture without losing detail. |
+| Resolution / frame rate | **4K, 60 fps** (2.7K or 1080p at 60 also work) | 60 fps keeps fast play smooth. Footage at 120 or 240 fps works too, and is exported at 60. 4K leaves room to straighten the picture without losing detail. |
 | Aspect ratio | **16:9** | YouTube is 16:9. Taller ratios (4:3, 8:7) get black bars. |
 | Lens | **Wide** | Shows the whole zone from behind the net. |
 | HyperSmooth (stabilisation) | **Off** | The camera does not move, and stabilisation only crops the picture. |
@@ -161,8 +161,8 @@ current clip with the look applied.
   laptop, swipe sideways with two fingers over the clips (or over the zoomed-in timeline) to
   scroll along them.
 - The **timeline** under the video shows the clip in blue with its highlight marked, and a green
-  line where play came near the net. Click or drag on it to move through the video, and scroll
-  the mouse wheel over it to zoom in.
+  graph of how much is happening near the net. Click or drag on it to move through the video, and
+  scroll the mouse wheel over it to zoom in.
 - The video is a small preview copy (**Preview · 432p** in its corner), so it looks softer than
   your videos will. Its colours and brightness match the real video, so the look you set here
   is the look you get, and the exported videos are made from the camera's full-size files.
@@ -171,7 +171,11 @@ current clip with the look applied.
 to where it should start and click **Start here** (`I`), or to where it should end and click **End
 here** (`O`). **Reset** puts the usual length back.
 
-**Moving a clip.** If the clip starts too late or too early, move it:
+**Moving a highlight.** Drag its marker along the timeline: the video follows, so you can see where
+you are putting it. `Esc` before you let go puts it back. **Right-click** a marker to make it a
+save, a goal or a plain highlight, or to delete it.
+
+**Moving a clip.** If the clip starts too late or too early, you can also use the buttons:
 
 | Button | Key | What it does |
 | --- | --- | --- |
@@ -183,20 +187,21 @@ here** (`O`). **Reset** puts the usual length back.
 | **Undo** | `Ctrl+Z` | Undoes the last change. |
 
 Other keys: `←` / `→` jump 2 seconds (with `Shift`, 10), `,` / `.` step a frame, `↑` / `↓`
-previous or next clip. The full list is on the right, under **Keys**.
+previous or next clip. The full list is under **Help > Keyboard shortcuts** (`F1`), and the
+**Edit** menu has the same actions.
 
 **Seconds before** and **Seconds after** (on the right) set how much of the game goes around every
 tag whose clip you have not made longer or shorter. 7 and 3 suit most plays; make *before* longer
 if your tags tend to be late.
 
 **Saves and goals (optional).** Press `S` on a clip that was a save, or `G` on a goal (press again
-to undo it). The clip shows it, the highlights can show a running count of shots and goals in the
-corner, and the YouTube description lists the shots, saves and save percentage.
+to undo it). The clip shows it. If you mark every save, you can also turn on a running count of shots
+and goals (see [step 3](#step-3-details-and-export)).
 
 **Finding moments you forgot to tag.** Switch to **Whole game** at the top right. The timeline then
 covers the whole game, with **P1**, **P2** and **P3** where each period starts, a marker for every
-highlight, and green where play came near the net. Bright green with no blue clip over it may be a
-play the camera missed: **Next play** (or `↓`) jumps from one to the next. When you find one,
+highlight, and a green graph that rises where play came near the net. Bright green with no blue clip
+over it may be a play nobody tagged: **Next play** (or `↓`) jumps from one to the next. When you find one,
 click **+ Add highlight here** (or press `A`, or `S` or `G` to add it as a save or a goal).
 
 ![Whole game: the whole game on the timeline, with each period, each highlight and play near the net](docs/images/04-whole-game.jpg)
@@ -204,8 +209,12 @@ click **+ Add highlight here** (or press `A`, or `S` or `G` to add it as a save 
 Without the camera's `.LRV` files, the first look at a new part of the game takes a moment while
 the program makes a preview of it. Playing through the whole game at 4× works best with them.
 
-Your changes are saved as you go, in the game's folder. **Restore the camera's highlights** puts
-back the tags the camera recorded, if you want to start over.
+Your changes are saved as you go, in the game's folder, and are there when you open it again.
+
+**Starting over.** **Go back to the camera's highlights** (on the right, under **Highlights**) undoes
+every change to the clips and puts back the tags the camera recorded. Your edits are kept: **Bring
+back my edits** returns them.
+
 
 ---
 
@@ -218,7 +227,8 @@ The program measures each recording and corrects the brightness and colour autom
 
 If something still looks off, use the sliders on the right. **Every change shows on the video
 straight away, while it plays**, so play a clip and adjust until it looks right. Hold down
-**Hold to see original** to compare with the camera's own picture, and **Reset** to go back.
+**Hold to see original** to compare with the camera's own picture, double-click a slider to put just
+that one back, and **Reset** to put them all back.
 
 | If the video... | Try |
 | --- | --- |
@@ -272,8 +282,9 @@ If a team is left blank, the program warns you, because the titles would say "Ho
    whole game** or **A video for each period** (each with a fade and a "PERIOD 1" title, handy for
    a coach). Under each choice the program lists the files it will save and about how big they
    are, and the total against the free space on the drive.
-2. If you marked saves and goals, **Show the shot count in the corner** adds the running count
-   (SHOTS 11 GOALS 1) to the highlights. It goes up at each highlight.
+2. If you marked the saves, **Show the shot count** adds a running count (SHOTS 11 GOALS 1) to the
+   corner of the highlights and a shots line to the YouTube descriptions. It is off until you tick
+   it, and counts only what you marked, so mark every save first.
 3. Choose the quality:
    - **YouTube 1440p (recommended).** YouTube plays 1440p uploads at higher quality, even to
      people watching in 1080p.
@@ -315,7 +326,7 @@ you about both.
    Shots on goal: 11 · Saves: 10 · Goals: 1 (.909)
    ```
 
-   The shots line appears when you have marked saves and goals.
+   The shots line appears when **Show the shot count** is ticked.
 
    The full game's description also lists **chapters**: a time for each period and highlight.
    YouTube turns these into sections on the progress bar, so viewers can jump straight to a
@@ -336,22 +347,30 @@ once YouTube has finished processing it, which can take an hour or more for a fu
 
 ## Make a thumbnail with ChatGPT or Gemini
 
-1. On the Review step, find a good moment, pause on it, and click **Save this frame for the
-   thumbnail** (under the sliders). The frame is saved as a full-size picture, with your look
-   applied, next to the exported videos.
+1. On the Review step, find a good moment, pause on it, and click **Use this picture for the
+   thumbnail...** (under the sliders). Scroll to **zoom in** on your player, drag to move, and leave
+   some empty ice on one side for the words. **Save this picture** saves it with your look applied,
+   next to the exported videos.
 
    ![A saved frame](docs/images/07-thumbnail-frame.jpg)
-2. On the Export step, click **Copy thumbnail prompt**.
+2. On the Export step, make sure your player's name and number are filled in. Under **Thumbnail**, type
+   a **background colour** and an **accent colour** if you like, such as "dark navy" and "light blue"
+   (they are kept for every game; left blank, your jersey colours are used). Then click **Copy
+   thumbnail prompt**.
 3. Open [ChatGPT](https://chatgpt.com) or [Gemini](https://gemini.google.com), **attach the saved
    frame** (the paperclip or **+** button), paste the prompt, and send it.
-4. Check the text on the picture it makes: image tools sometimes misspell words. If something is
-   wrong, ask it to fix that ("the date should read Nov 11, 2026"). Then download the picture.
+4. Check the picture it makes against your own: image tools sometimes misspell words, or change small
+   things like jersey lettering, stripes and faces. If something is wrong, ask it to fix that ("the date should read Nov 11, 2026"). Then download the picture.
 5. Upload it as the video's thumbnail in YouTube Studio. YouTube's limit is 2 MB: if the picture
    is bigger, open it in Paint and **Save as** JPEG.
 
-The prompt asks for a realistic picture based on your frame, with "HIGHLIGHTS" (or "FULL GAME"),
-the teams, the date and the score in large text. The attached frame keeps the rink, the jerseys
-and the camera angle true to your game. Without it, the image tool invents a scene.
+The prompt asks for your real picture, tidied up, with your player's number and name in large text,
+then their position, team, level, the opponent and the date. It tells the image tool not to add or
+change anything on the ice. Without an attached picture, the tool invents a scene.
+
+**Change the look...** lets you describe the style in your own words. The names, teams and date are
+filled in for you either way.
+
 
 ---
 
@@ -371,7 +390,10 @@ Export step warns you when Windows is saving power, with a link to that setting.
 
 **The video freezes or stays black.** Click **Reload video** (under the sliders).
 
-**The export failed, or something else went wrong.** Click **Copy diagnostics** at the bottom
+**The export failed.** Try **Tools > Video encoder > Processor only**. It is slower, but does not depend
+on your graphics card.
+
+**It still fails, or something else went wrong.** Click **Copy diagnostics** at the bottom
 right of the window and paste it into a [new issue](../../issues/new). It contains the program's
 version, your PC's graphics card, the error and the program's recent log. The log names your
 game folders, so read it through before posting (issues are public) and remove anything you'd
